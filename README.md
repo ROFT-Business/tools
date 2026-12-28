@@ -6,7 +6,7 @@ Free tools for Windows PCs. They have no adverts and no account, and nothing is 
 
 | Tool | What it does | Download |
 |---|---|---|
-| **ROFT PC Tool Box** | One window for all the tools: it opens, installs, updates and removes them. Start here | [Version 0.12](https://github.com/ROFT-Business/tools/releases/download/roft-pc-tool-box-0.12/ROFT.PC.Tool.Box.Setup.0.12.exe) (32 MB) |
+| **ROFT PC Tool Box** | One window for all the tools: it opens, installs, updates and removes them. Start here | [Version 0.13](https://github.com/ROFT-Business/tools/releases/download/roft-pc-tool-box-0.13/ROFT.PC.Tool.Box.Setup.0.13.exe) (32 MB) |
 | **ROFT Files** | Browse up to four folders beside each other. Copy, move, rename, zip and open files | [Version 0.9.13](https://github.com/ROFT-Business/tools/releases/download/roft-files-0.9.13/ROFT.Files.Setup.0.9.13.exe) (38 MB) |
 | **ROFT Reader** | Read PDF files, fill in forms, sign, black out, join and split | [Version 0.10.1](https://github.com/ROFT-Business/tools/releases/download/roft-reader-0.10.1/ROFT.Reader.Setup.0.10.1.exe) (36 MB) |
 | **ROFT Guard** | Shows whether your antivirus works, and what starts by itself. It is not an antivirus | [Version 0.9.7](https://github.com/ROFT-Business/tools/releases/download/roft-guard-0.9.7/ROFT.Guard.Setup.0.9.7.exe) (32 MB) |
@@ -44,7 +44,7 @@ To see the fingerprint of a file, open a terminal in its folder and type `certut
 c572c32e763c54d741c78ff4902ed28aa66b17fb049226364b99b9a85eb1de83  ROFT.Files.Setup.0.9.13.exe
 7a803aa44457ea6a474ccbfc4407af48b6bca1ae23e18042ccf1f16c7f3c5b5a  ROFT.Guard.Setup.0.9.7.exe
 113f756eec9b4b47da99beaa570e44578f152b0320d489a319dfe27952be7800  ROFT.Health.Setup.0.10.1.exe
-d9f42a550f5036bd914020b80b1b43fe390bdbbaf29f2dca6dab53e006020b79  ROFT.PC.Tool.Box.Setup.0.12.exe
+af3ed260cf64efa48c247a8a0c5c35d21dcba5e0efb43f19cd0ee7e9cdfb1a7c  ROFT.PC.Tool.Box.Setup.0.13.exe
 08daa25bb2569e61dca942176e08e103f6e5f840b7fc1165471f92bb27eeebb0  ROFT.Reader.Setup.0.10.1.exe
 95b5b033ee075c1b7cecb5882cb51f0656d56c44c3a3419adf9b774130865090  ROFT.Recovery.Setup.0.9.1.exe
 3da40d8a470ac708dc2a913142fd52dece2c819f68099bf67e658c99e6bffe0c  ROFT.Setup.Setup.0.9.1.exe
